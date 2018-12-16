@@ -27,6 +27,14 @@
 - https://pypi.org/project/dockerspaniel/
 - https://pypi.org/project/hayaku/
 - https://pypi.org/project/dockerscript/
+- https://pypi.org/project/docker-hica/
+- https://pypi.org/project/dockermatrix/
+- https://pypi.org/project/wdocker/
+- https://github.com/evansde77/dockerstache
+- https://pypi.org/project/colin/
+- https://pypi.org/project/dockhand/
+- https://pypi.org/project/ReSubuser/
+- https://pypi.org/project/dockalot/
 
 To support a quickstart, reversing an existing Dockerfile into yaml
 - https://pypi.org/project/dockerfile2json/
