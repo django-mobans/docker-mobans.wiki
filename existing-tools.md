@@ -1,3 +1,4 @@
+- https://github.com/envygeeks/docker-template
 - https://github.com/jboss-dockerfiles/dogen , which become concreate, and is now https://github.com/cekit/cekit (probably a good replacement for this repo)
 - https://pypi.org/project/hpccm/
 - https://github.com/austinpray/dockerfile-compose
@@ -34,7 +35,11 @@
 - https://pypi.org/project/colin/
 - https://pypi.org/project/dockhand/
 - https://pypi.org/project/ReSubuser/
-- https://pypi.org/project/dockalot/
+- https://pypi.org/project/dockalot/ (ansible)
+- https://pypi.org/project/image-generator/
+- https://pypi.org/project/ansible-container/
+- https://pypi.org/project/container-transform/
+- https://github.com/gdraheim/docker-copyedit
 
 To support a quickstart, reversing an existing Dockerfile into yaml
 - https://pypi.org/project/dockerfile2json/
