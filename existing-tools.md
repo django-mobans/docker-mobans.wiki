@@ -16,6 +16,7 @@
 - https://pypi.org/project/moby/
 - https://pypi.org/project/djtempl/
 - https://pypi.org/project/dockerscript/
+- https://pypi.org/project/docker-jinja/
 
 To support a quickstart, reversing an existing Dockerfile into yaml
 - https://pypi.org/project/dockerfile2json/
