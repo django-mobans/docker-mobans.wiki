@@ -17,6 +17,16 @@
 - https://pypi.org/project/djtempl/
 - https://pypi.org/project/dockerscript/
 - https://pypi.org/project/docker-jinja/
+- https://pypi.org/project/dockapt/
+- https://pypi.org/project/galley/
+- https://pypi.org/project/j2docker/
+- https://pypi.org/project/dockerbuild-images/
+- https://pypi.org/project/docker-playbook/
+- https://pypi.org/project/wharfrat/
+- https://pypi.org/project/docker-crane/
+- https://pypi.org/project/dockerspaniel/
+- https://pypi.org/project/hayaku/
+- https://pypi.org/project/dockerscript/
 
 To support a quickstart, reversing an existing Dockerfile into yaml
 - https://pypi.org/project/dockerfile2json/
