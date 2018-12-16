@@ -25,3 +25,4 @@ To support a quickstart, reversing an existing Dockerfile into yaml
 Documentation
 - https://pypi.org/project/yaml2rst/
 - https://gitlab.com/jayvdb/mobans/tree/generate-schema
+- https://pypi.org/project/types4yaml/ (repo where?)
